@@ -1,0 +1,20 @@
+{
+  "id": "plan-nyc-001",
+  "sku": {"id": "COFFEE-12"},
+  "due_in_days": 5,
+  "destination": {
+    "id": "NYC",
+    "forecast_demand": 100,
+    "safety_stock": 20,
+    "on_hand": 50,
+    "inbound_by_due": 10
+  },
+  "transfer_sources": [
+    {"id": "ATL", "on_hand": 120, "safety_stock": 40, "lead_days": 2, "unit_cost_cents": 90, "fixed_cost_cents": 500},
+    {"id": "BOS", "on_hand": 85, "safety_stock": 40, "lead_days": 1, "unit_cost_cents": 60, "fixed_cost_cents": 200}
+  ],
+  "suppliers": [
+    {"id": "SUPPLIER-A", "capacity": 500, "minimum_order": 100, "lead_days": 4, "unit_cost_cents": 125, "fixed_cost_cents": 800},
+    {"id": "SUPPLIER-B", "capacity": 500, "minimum_order": 50, "lead_days": 8, "unit_cost_cents": 80, "fixed_cost_cents": 500}
+  ]
+}
