@@ -1,0 +1,16 @@
+{
+  "id": "plan-nyc-purchase-demo",
+  "sku": {
+    "id": "COFFEE-12"
+  },
+  "due_in_days": 5,
+  "destination": {
+    "id": "NYC",
+    "forecast_demand": 100,
+    "safety_stock": 20,
+    "on_hand": 50,
+    "inbound_by_due": 10
+  },
+  "transfer_sources": [],
+  "suppliers": []
+}
